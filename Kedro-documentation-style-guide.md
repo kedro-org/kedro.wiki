@@ -6,9 +6,7 @@ We prefer to think of the following list as guidelines rather than rules because
 
 Where it's not obvious what the style should be, it's worth consulting the [Microsoft style guide](https://docs.microsoft.com/en-gb/style-guide/welcome/). We also use the [INCITS Inclusive Terminology Guidelines](https://standards.incits.org/apps/group_public/download.php/131246/eb-2021-00288-001-INCITS-Inclusive-Terminology-Guidelines.pdf).
 
-```{note}
-If you are unsure of our preferred style, just do what you can in your documentation contribution, and note any queries. We can always iterate the submission with you when you create a pull request.
-```
+> If you are unsure of our preferred style, just do what you can in your documentation contribution, and note any queries. We can always iterate the submission with you when you create a pull request.
 
 ### Language
 * Use UK English
@@ -22,36 +20,20 @@ If you are unsure of our preferred style, just do what you can in your documenta
 ### Links
 * Make hyperlink descriptions as descriptive as you can. This is a good description:
 
-```text
-Learn how to [update the project pipeline](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
-```
+* Learn how to [update the project pipeline](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
 
 This is less helpful:
 
-```text
-Learn how to update the [project pipeline](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
-```
+* Learn how to update the [project pipeline](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
 
 Don't write this:
 
-```text
-To learn how to update the project pipeline, see [here](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
-```
+* To learn how to update the project pipeline, see [here](https://docs.kedro.org/en/stable/tutorial/create_pipelines.html#update-the-project-pipeline)
 
 ### Capitalisation
 * Only capitalise proper nouns e.g. names of technology products, other tools and services. See the [Kedro lexicon section](#kedro-lexicon) below for additional guidance.
 * Don't capitalise cloud, internet, machine learning, advanced analytics etc. as per the [Microsoft style guide](https://docs.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/accessibility-terms).
-* Follow sentence case, which capitalises only the first word of a title/subtitle. We prefer this:
-
-```text
-## An introduction to pipelines
-```
-
-Don't write this:
-
-```text
-## An Introduction to Pipelines
-```
+* Follow sentence case, which capitalises only the first word of a title/subtitle. We prefer this "An introduction to pipelines" to this "An Introduction to Pipelines".
 
 ### Bullets
 * Capitalise the first word.
