@@ -74,3 +74,35 @@ Do not pass "Go", do not collect £200.
 * Avoid passive tense. What is passive tense? If you can add "by zombies" to the end of any sentence, it is passive.
   * For example: "The configuration steps should be completed." can also be read as: "The configuration should be completed BY ZOMBIES".
   * Instead, you'd write this: "You should complete the configuration steps" or better still, "Complete the configuration steps".
+
+### Tone of voice
+The Kedro brand has a particular tone of voice: Simple, Friendly and Functional.
+
+#### Simple
+
+Simple is clear, concise and direct.
+
+> We build new skills within your team.
+
+Simple is not vague, verbose or full of jargon.
+
+> We leverage your existing organisational resources to synthesise novel competencies.
+
+#### Friendly 
+Friendly is approachable and open, and it makes discussions flow.
+
+> Kedro: Let’s make change happen. Together.
+
+Friendly is not secretive, negative, vague or non-inclusive.
+
+> Kedro is used to cause change in your tier one organisation.
+
+#### Functional
+
+Functional is compelling, positive, inspiring.
+
+> 200+ successful projects and counting.
+
+Functional is not try-hard, cliched or hyperbolic.
+
+> We’re ultra-sucessful business-builders.
