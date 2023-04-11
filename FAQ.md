@@ -32,49 +32,9 @@ The data layers don’t have to exist locally in the `data` folder within your p
 
 ## Who maintains Kedro?
 
-Kedro was originally designed by [Aris Valtazanos](https://github.com/arisvqb) and [Nikolaos Tsaousis](https://github.com/tsanikgr) at QuantumBlack to solve challenges they faced in their project work. Their work was later turned into an internal product by [Peteris Erins](https://github.com/Pet3ris), [Ivan Danov](https://github.com/idanov), [Nikolaos Kaltsas](https://github.com/nikos-kal), [Meisam Emamjome](https://github.com/misamae) and [Nikolaos Tsaousis](https://github.com/tsanikgr). In the project's latest iteration it is an incubating project within [LF AI & Data](https://lfaidata.foundation/).
+The documentation about Kedro's [Technical Steering Committee](https://docs.kedro.org/en/latest/contribution/technical_steering_committee.html) describes the detail of how Kedro is maintained, and the team behind the project.
 
-Currently, the core Kedro team consists of
-[Ahdra Merali](https://github.com/AhdraMeraliQB),
-[Andrew Mackay](https://github.com/Mackay031),
-[Ankita Katiyar](https://github.com/ankatiyar),
-[Antony Milne](https://github.com/AntonyMilneQB),
-[Cvetanka Nechevska](https://github.com/cvetankanechevska),
-[Deepyaman Datta](https://github.com/deepyaman),
-[Gabriel Comym](https://github.com/comym),
-[Huong Nguyen](https://github.com/Huongg),
-[Ivan Danov](https://github.com/idanov),
-[Jannic Holzer](https://github.com/jmholzer),
-[Jo Stichbury](https://github.com/stichbury),
-[Joel Schwarzmann](https://github.com/datajoely),
-[Juan Luis Cano](https://github.com/astrojuanlu),
-[Lim Hoang](https://github.com/limdauto),
-[Merel Theisen](https://github.com/merelcht),
-[Nero Okwa](https://github.com/NeroOkwa),
-[Nok Lam Chan](https://github.com/noklam),
-[Rashida Kanchwala](https://github.com/rashidakanchwala),
-[Sajid Alam](https://github.com/SajidAlamQB),
-[Tynan DeBold](https://github.com/tynandebold) and
-[Yetunde Dada](https://github.com/yetudada).
-
-Former core team members with significant contributions include:
-[Andrii Ivaniuk](https://github.com/andrii-ivaniuk),
-[Anton Kirilenko](https://github.com/Flid),
-[Dmitrii Deriabin](https://github.com/dmder),
-[Gordon Wrigley](https://github.com/tolomea),
-[Hamza Oza](https://github.com/hamzaoza),
-[Ignacio Paricio](https://github.com/ignacioparicio),
-[Jiri Klein](https://github.com/jiriklein),
-[Kiyohito Kunii](https://github.com/921kiyo),
-[Laís Carvalho](https://github.com/laisbsc),
-[Liam Brummitt](https://github.com/bru5),
-[Lorena Bălan](https://github.com/lorenabalan),
-[Nasef Khan](https://github.com/nakhan98),
-[Richard Westenra](https://github.com/richardwestenra),
-[Susanna Wong](https://github.com/studioswong) and
-[Zain Patel](https://github.com/mzjp2).
-
-And last, but not least, all the open-source contributors whose work went into all Kedro [releases](https://github.com/kedro-org/kedro/blob/main/RELEASE.md).
+We also want to thank all the open-source contributors whose work goes into [Kedro releases](https://github.com/kedro-org/kedro/blob/main/RELEASE.md).
 
 
 ## How can I cite Kedro?
