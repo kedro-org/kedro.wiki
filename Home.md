@@ -1,11 +1,11 @@
 Welcome to the Kedro wiki!
 
-- [Kedro architecture overview](#kedro-architecture-overview)
-  * [Kedro project](#kedro-project)
-  * [Kedro starter](#kedro-starter)
-  * [Kedro library](#kedro-library)
-  * [Kedro framework](#kedro-framework)
-  * [Kedro extension](#kedro-extension)
+- [Kedro architecture overview](Architecture#kedro-architecture-overview)
+  * [Kedro project](Architecture#kedro-project)
+  * [Kedro starter](Architecture#kedro-starter)
+  * [Kedro library](Architecture#kedro-library)
+  * [Kedro framework](Architecture#kedro-framework)
+  * [Kedro extension](Architecture#kedro-extension)
 - [Frequently asked questions](#frequently-asked-questions)
   * [What is data engineering convention?](#what-is-data-engineering-convention-)
   * [Who maintains Kedro?](#who-maintains-kedro-)
