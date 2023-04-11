@@ -1,7 +1,7 @@
 ## Integration testing and best practice
-https://discord.com/channels/778216384475693066/931533715291648041
-this one too
-https://discord.com/channels/778216384475693066/778998585454755870/864551888137486336
+- https://linen-discord.kedro.org/t/2203203/Hey-318412012701089794-A-few-guidelines-I-try-to-stick-to-1-
+- https://discord.com/channels/778216384475693066/931533715291648041
+- https://discord.com/channels/778216384475693066/778998585454755870/864551888137486336
 
 ## How to organise/re-use code in multiple nodes/pipelines
 https://discord.com/channels/778216384475693066/846330075535769601/1035544689388036106
