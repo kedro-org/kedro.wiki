@@ -1,5 +1,5 @@
 ## Integration testing and best practice
-- https://linen-discord.kedro.org/t/2203203/Hey-318412012701089794-A-few-guidelines-I-try-to-stick-to-1-
+- [General Guideline for unit testing kedro project](https://linen-discord.kedro.org/t/2203203/Hey-318412012701089794-A-few-guidelines-I-try-to-stick-to-1-)
 - https://discord.com/channels/778216384475693066/931533715291648041
 - https://discord.com/channels/778216384475693066/778998585454755870/864551888137486336
 
