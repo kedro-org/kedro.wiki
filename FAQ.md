@@ -13,11 +13,9 @@ brains behind a layered data-engineering convention as a model of managing data.
 
 Refer to the following table below for a high level guide to each layer's purpose
 
-```{note}
-The data layers don’t have to exist locally in the `data` folder within your project, but we recommend that you structure your S3 buckets or other data stores in a similar way.
-```
+> **Note**:The data layers don’t have to exist locally in the `data` folder within your project, but we recommend that you structure your S3 buckets or other data stores in a similar way.
 
-![](../meta/images/data_engineering_convention.png)
+![data_engineering_convention](https://user-images.githubusercontent.com/5180475/231181442-1c528fe6-9c28-4e4a-afc2-c0609b77b2cc.png)
 
 | Folder in data | Description                                                                                                                                                                                                                                                                                                                                                       |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
