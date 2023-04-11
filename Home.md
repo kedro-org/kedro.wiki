@@ -1,4 +1,4 @@
-Welcome to the Kedro wiki!
+Welcome to the Kedro wiki! These are the pages we have added so far. Feel free to contribute more, or fix/update if you see anything that needs it.
 
 - [Kedro architecture overview](Architecture#kedro-architecture-overview)
   * [Kedro project](Architecture#kedro-project)
