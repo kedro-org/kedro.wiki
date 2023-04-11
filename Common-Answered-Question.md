@@ -25,5 +25,5 @@ https://discord.com/channels/778216384475693066/941044759009587262/9410934952365
 ## How to use IDE Debugger with Kedro?
 Note that if you are running a debugger with tests, you may need to add an extra argument `--no-cov` to make it work properly.
 
-VS Code: https://docs.kedro.org/en/stable/development/set_up_vscode.html
+VS Code: https://docs.kedro.org/en/stable/development/set_up_vscode.html. 
 PyCharm: https://docs.kedro.org/en/stable/development/set_up_pycharm.html?highlight=ide
