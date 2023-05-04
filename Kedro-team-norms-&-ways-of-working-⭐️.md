@@ -40,14 +40,16 @@
    * vision/goal setting
    * technical workstreams that benefit from whiteboard brainstorming
    * conflict resolution
-* We use the #kedro-team Slack channel on Kedro-Org for:
-   * internal discussions that don't need to happen in real time
+* We use the #kedro-team Slack channel on QB for:
    * letting others know if you are unavailable for e.g. holiday, illness, training
-   * sharing fun or useful information/links/code-snippets
+   * sharing fun or useful information/links/code-snippets that cannot be shared on the #kedro-TSC Slack channel on the Kedro Slack organisation.
+* We use the #kedro-TSC Slack channel on the Kedro Slack organisation for:
+   * internal TSC discussions that don't need to happen in real time
+   * sharing fun or useful information/links/code-snippets that are helpful within the TSC but not relevant more broadly
 * We use Zoom for team meetings and 1-1 sessions that don't require us to be in the office.
    * We'll strive to turn on cameras for zoom meetings as much as possible.
 * We use e-mail for scheduling meetings and communicating meeting preparations.
-* We use Confluence and GitHub wikis to document team norms, processes, and other things we need to be able to find back easily.
+* We use Confluence and GitHub wikis to document team norms, processes, and other things we need to be able to find easily.
    * We will use Confluence only for internal information that cannot be shared with the open-source community.
 * We use GitHub issues for sharing technical ideas or issues.
    * Keeping notes on technical (conflict) resolutions
