@@ -20,6 +20,7 @@
 * In retrospectives for general conflict regarding work practices.
 
 ## This is how we look back on and celebrate achievements 🥳
+* Through bi-weekly Sprint demos.
 * Through quarterly Kedro showcase sessions to show our work to the community.
 * By giving praise to our teammates:
    * In retrospectives
@@ -33,6 +34,7 @@
 * Through Kedro social events.
 
 ## This is how we talk and share ideas 💡
+* We have daily standup meetings, bi-weekly sprint planning, retrospective, backlog grooming and sprint demo meetings. These team meetings take priority and we all aim to attend.
 * We aim to share information publicly unless it’s really not possible
 * We have in-person meetings for important topics such as:
    * vision/goal setting
