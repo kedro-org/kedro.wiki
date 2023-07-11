@@ -28,7 +28,6 @@ Each member of this list will be the Kedro Wizard during one week, taking turns 
 
 - Ahdra
 - Ankita
-- Jannic
 - Juan Luis
 - Merel
 - Nero
