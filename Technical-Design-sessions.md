@@ -10,8 +10,7 @@
 
 # How to book a Tech Design
 - Create specific TD tags for Github issues to specify topics (e.g., implementation discussion, user research summary, learning session).
-[@Merel](https://kedro-org.slack.com/team/U03S12METRA)
- to ask for a topic every Thursday, if there’s none by Friday the meeting will be cancelled.
+@Merel to ask for a topic every Thursday, if there’s none by Friday the meeting will be cancelled.
 - Tech Design is “bookable” through project board https://github.com/orgs/kedro-org/projects/2/views/19, just move your topic to the Next Up column for it to be discussed.
 
 # How to Run Tech Design
