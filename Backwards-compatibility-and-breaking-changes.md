@@ -18,6 +18,6 @@ All non-breaking changes go into `main`, from which a minor release can be deplo
 
 All breaking changes go into `develop`, from which a major release can be deployed at any time. The `develop` branch contains all commits from the `main` branch, but the `main` branch does not contain all the commits from `develop` until the next major release.
 
-![Kedro Gitflow Diagram](https://docs.kedro.org/meta/images/kedro_gitflow.svg)
+![Kedro Gitflow Diagram](https://docs.kedro.org/en/stable/_images/kedro_gitflow.svg)
 
 Got a question about the development process? Ask the community on [Slack](https://slack.kedro.org) if you need to!
