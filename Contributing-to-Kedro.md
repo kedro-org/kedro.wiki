@@ -20,3 +20,12 @@ Contributions based on existing issues from the Kedro team, or issues that the t
 Any contributions that affect fundamental changes to the Kedro Framework would require discussion first. In this case, we recommend opening an issue instead of a pull request.
 
 You can also make a contribution to [Awesome Kedro](https://github.com/kedro-org/awesome-kedro), our curated list of community content.
+
+## Who maintains Kedro?
+The documentation about Kedro's [Technical Steering Committee](https://docs.kedro.org/en/latest/contribution/technical_steering_committee.html) describes the detail of how Kedro is maintained, and the team behind the project.
+
+We also want to thank all the open-source contributors whose work goes into [Kedro releases](https://github.com/kedro-org/kedro/blob/main/RELEASE.md).
+
+## How can I cite Kedro?
+
+If you're an academic, Kedro can also help you, for example, as a tool to solve the problem of reproducible research. Use the "Cite this repository" button on [our repository](https://github.com/kedro-org/kedro) to generate a citation from the [CITATION.cff file](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files).
