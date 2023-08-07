@@ -4,7 +4,7 @@ This page explains the principles and development process that we ask contributi
 
 In short, when you submit code changes, your submissions are understood to be under the same the [Apache 2.0 License](https://github.com/kedro-org/kedro/blob/main/LICENSE.md) that covers the Kedro project. You should have permission to share the submitted code.
 
-You don't need to contribute code to help the Kedro project. See our list of other ways [you can contribute to Kedro](https://github.com/kedro-org/kedro/blob/main/CONTRIBUTING.md).
+You don't need to contribute code to help the Kedro project. See our list of other ways [you can contribute to Kedro](Contribute-to-Kedro).
 |:-|
 
 ## Introduction
@@ -57,7 +57,7 @@ We focus on three areas for contribution: `core`, `extras` and `plugin`:
 
 - `core` refers to the primary Kedro library. Read the [`core` contribution process](#core-contribution-process) for details.
 - `extras` refers to features that could be added to `core` that do not introduce too many dependencies or require new Kedro CLI commands to be created. Read the [`extras` contribution process](#extras-contribution-process) for more information.
-- [`plugin`](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](https://docs.kedro.org/en/stable/extend_kedro/custom_datasets.md) to the `kedro-datasets` package. The [`plugin` development documentation](https://docs.kedro.org/en/stable/extend_kedro/plugins.md) contains guidance on how to design and develop a Kedro `plugin`.
+- [`plugin`](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](https://docs.kedro.org/en/stable/extend_kedro/custom_datasets.html) to the `kedro-datasets` package. The [`plugin` development documentation](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) contains guidance on how to design and develop a Kedro `plugin`.
 
 
 ### `core` contribution process
