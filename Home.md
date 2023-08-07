@@ -12,6 +12,7 @@ Welcome to the Kedro wiki! These are the pages we have added so far. Feel free t
   * [Which contributions are likely to be accepted?](Contribute-to-Kedro#which-contributions-are-likely-to-be-accepted)
   * [Who maintains Kedro?](Contribute-to-Kedro#who-maintains-kedro)
   * [How can I cite Kedro?](Contribute-to-Kedro#how-can-i-cite-kedro)
+- [Contribute changes to Kedro that are tested on Databricks](Contribute-changes-to-Kedro-that-are-tested-on-Databricks)
 - [Kedro documentation style guide](Kedro-documentation-style-guide)
   * [Language](Kedro-documentation-style-guide#language)
   * [Formatting](Kedro-documentation-style-guide#formatting)
