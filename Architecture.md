@@ -2,7 +2,7 @@ _(Temporary dump from the original docs, see https://github.com/kedro-org/kedro/
 
 # Kedro architecture overview
 
-![Kedro architecture diagram](../meta/images/kedro_architecture.png)
+![Kedro architecture diagram](https://docs.kedro.org/en/0.18.5/_images/kedro_architecture.png)
 
 At a high level, Kedro consists of five main parts:
 
