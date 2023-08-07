@@ -57,7 +57,7 @@ We focus on three areas for contribution: `core`, `extras` and `plugin`:
 
 - `core` refers to the primary Kedro library. Read the [`core` contribution process](#core-contribution-process) for details.
 - `extras` refers to features that could be added to `core` that do not introduce too many dependencies or require new Kedro CLI commands to be created. Read the [`extras` contribution process](#extras-contribution-process) for more information.
-- [`plugin`](../extend_kedro/plugins.md) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](../extend_kedro/custom_datasets.md) to the `kedro-datasets` package. The [`plugin` development documentation](../extend_kedro/plugins.md) contains guidance on how to design and develop a Kedro `plugin`.
+- [`plugin`](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](https://docs.kedro.org/en/stable/extend_kedro/custom_datasets.md) to the `kedro-datasets` package. The [`plugin` development documentation](https://docs.kedro.org/en/stable/extend_kedro/plugins.md) contains guidance on how to design and develop a Kedro `plugin`.
 
 
 ### `core` contribution process
@@ -67,7 +67,7 @@ Typically, we only accept small contributions to the `core` Kedro library, but w
 To contribute:
 
 1. Create a feature branch on your forked repository and push all your local changes to that feature branch.
-2. Is your change [non-breaking and backwards-compatible](./backwards_compatibility.md)? Your feature branch should branch off from:
+2. Is your change [non-breaking and backwards-compatible](Backwards-compatibility-and-breaking-changes)? Your feature branch should branch off from:
    <ol type="a">
      <li><code>main</code> if you intend for it to be a non-breaking, backwards-compatible change.</li>
      <li><code>develop</code> if you intend for it to be a breaking change.</li>
@@ -94,7 +94,7 @@ You can add new work to `extras` if you do not need to create a new Kedro CLI co
 2. Work in [`extras`](https://github.com/kedro-org/kedro/tree/main/kedro/extras) and create a feature branch on your forked repository and push all your local changes to that feature branch.
 3. Before you submit a pull request, please ensure that unit tests, end-to-end (E2E) tests and linters are passing for your changes by running `make test`,`make e2e-tests` and `make lint` locally, have a look at the section [development set up](#before-you-start-development-set-up) section above.
 4. Include a `README.md` with instructions on how to use your contribution.
-5. Is your change [non-breaking and backwards-compatible](./backwards_compatibility.md)?
+5. Is your change [non-breaking and backwards-compatible](Backwards-compatibility-and-breaking-changes)?
    <ol type="a">
      <li>For backwards compatible changes, open a PR against the <code>kedro-org:main</code> branch from your feature branch.</li>
      <li>For changes that are NOT backwards compatible, open a PR against the <code>kedro-org:develop</code> branch from your feature branch.</li>
