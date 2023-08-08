@@ -1,1 +1,0 @@
-[Please see our blog post about Kedro principles](https://kedro.org/blog/development-principles-for-opinionated-teams).
