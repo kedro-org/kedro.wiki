@@ -47,7 +47,7 @@ To move or remove a page of documentation, first locate it in the repo, and also
 
 You need to submit any changes to the documentation via a branch.
 
-[Find out more about the process of submitting a PR to the Kedro project](Guidelines-for-contributing-developer).
+[Find out more about the process of submitting a PR to the Kedro project](Guidelines-for-contributing-developers).
 
 ### Help!
 
