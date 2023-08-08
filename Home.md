@@ -7,6 +7,7 @@ Welcome to the Kedro wiki! These are the pages we have added so far. Feel free t
 - [Guidelines for contributing developers](Guidelines-for-contributing-developers)
 - [Contribute changes to Kedro that are tested on Databricks](Contribute-changes-to-Kedro-that-are-tested-on-Databricks)
 - [Backwards compatibility and breaking changes](Backwards-compatibility-and-breaking-changes)
+- [Contribute to the Kedro documentation](Contribute-to-the-Kedro-documentation)
 - [Kedro documentation style guide](Kedro-documentation-style-guide)
 
 ## Kedro architecture
