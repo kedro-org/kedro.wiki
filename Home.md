@@ -1,44 +1,19 @@
 Welcome to the Kedro wiki! These are the pages we have added so far. Feel free to contribute more, or fix/update if you see anything that needs it.
 
-- [Kedro architecture overview](Architecture#kedro-architecture-overview)
-  * [Kedro project](Architecture#kedro-project)
-  * [Kedro starter](Architecture#kedro-starter)
-  * [Kedro library](Architecture#kedro-library)
-  * [Kedro framework](Architecture#kedro-framework)
-  * [Kedro extension](Architecture#kedro-extension)
-- [Frequently asked questions](FAQ#frequently-asked-questions)
+
+## Contribute to Kedro
+
 - [Contribute to Kedro](Contribute-to-Kedro)
-  * [How to contribute](Contribute-to-Kedro#how-to-contribute)
-  * [Which contributions are likely to be accepted?](Contribute-to-Kedro#which-contributions-are-likely-to-be-accepted)
-  * [Who maintains Kedro?](Contribute-to-Kedro#who-maintains-kedro)
-  * [How can I cite Kedro?](Contribute-to-Kedro#how-can-i-cite-kedro)
 - [Guidelines for contributing developers](Guidelines-for-contributing-developers)
-- [Backwards compatibility and breaking changes](Backwards-compatibility-and-breaking-changes)
 - [Contribute changes to Kedro that are tested on Databricks](Contribute-changes-to-Kedro-that-are-tested-on-Databricks)
+- [Backwards compatibility and breaking changes](Backwards-compatibility-and-breaking-changes)
 - [Kedro documentation style guide](Kedro-documentation-style-guide)
-  * [Language](Kedro-documentation-style-guide#language)
-  * [Formatting](Kedro-documentation-style-guide#formatting)
-  * [Links](Kedro-documentation-style-guide#links)
-  * [Capitalisation](Kedro-documentation-style-guide#capitalisation)
-  * [Bullets](Kedro-documentation-style-guide#bullets)
-  * [Notes](Kedro-documentation-style-guide#notes)
-  * [Kedro lexicon](Kedro-documentation-style-guide#kedro-lexicon)
-  * [Style](Kedro-documentation-style-guide#style)
-  * [Tone of voice](Kedro-documentation-style-guide#tone-of-voice)
-- [Kedro Framework Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
-  * [Pull request team norms](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F#pull-request-team-norms)
-  * [Review team norms](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F#review-team-norms)
+
+## Kedro architecture
+- [Kedro architecture overview](Architecture#kedro-architecture-overview)
+- [Frequently asked questions](FAQ#frequently-asked-questions)
+
+## Kedro framework team norms
 - [Kedro Framework team norms & ways of working ⭐️](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F)
-  * [This is how we reach alignment 🤝](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F#this-is-how-we-reach-alignment-)
-  * [This is how we confront conflicts 🧐](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F#this-is-how-we-confront-conflicts-)
-  * [This is how we look back on and celebrate achievements 🥳](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F#this-is-how-we-look-back-on-and-celebrate-achievements-)
-  * [This is how we talk and share ideas 💡](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F#this-is-how-we-talk-and-share-ideas-)
-- [Kedro Principles](Principles)
-  * [Modularity at the core ️📦](Principles#1-modularity-at-the-core-%EF%B8%8F)
-  * [Grow beginners into experts 🌱](Principles#2-grow-beginners-into-experts-)
-  * [User empathy without unfounded assumptions 🤝](Principles#3-user-empathy-without-unfounded-assumptions-)
-  * [Simplicity means bare necessities 🍞](Principles#4-simplicity-means-bare-necessities-)
-  * [There should be one obvious way of doing things 🎯](Principles#5-there-should-be-one-obvious-way-of-doing-things-)
-  * [A sprinkle of magic is better than a spoonful of it ✨](Principles#6-a-sprinkle-of-magic-is-better-than-a-spoonful-of-it-)
-  * [Lean process and lean product 👟](Principles#7-lean-process-and-lean-product-)
+- [Kedro Framework Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
 
