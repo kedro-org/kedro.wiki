@@ -14,13 +14,11 @@ If you would like to help improve Kedro, here are some ways to contribute.
 
 ## Which contributions are likely to be accepted?
 
-Dataset contributions to the [Kedro-Datasets](https://github.com/kedro-org/kedro-plugins/tree/main/kedro-datasets) plugin are the most frequently accepted, since they do not require any changes to the framework itself. However, we do not discourage contributions to any of the other [Kedro-Plugins](https://github.com/kedro-org/kedro-plugins).
+Dataset contributions to the [Kedro-Datasets](https://github.com/kedro-org/kedro-plugins/tree/main/kedro-datasets) plugin are the most frequently accepted, since they do not require any changes to the framework itself. 
 
-Contributions based on existing issues from the Kedro team, or issues that the team has deemed useful, are likely to be accepted.
+However, we do not discourage contributions to any of the other [Kedro-Plugins](https://github.com/kedro-org/kedro-plugins) or the framework or `Kedro-Viz`. As a guide, contributions based on existing issues from the Kedro team, or issues that the team has deemed useful, are most likely to be accepted. Any contributions that affect fundamental changes to the Kedro Framework would require discussion first. In this case, we recommend opening an issue instead of a pull request.
 
-Any contributions that affect fundamental changes to the Kedro Framework would require discussion first. In this case, we recommend opening an issue instead of a pull request.
-
-You can also make a contribution to [Awesome Kedro](https://github.com/kedro-org/awesome-kedro), our curated list of community content.
+You can also make a contribution to [`awesome-kedro`](https://github.com/kedro-org/awesome-kedro), our curated list of community content through a PR.
 
 ## Who maintains Kedro?
 The documentation about Kedro's [Technical Steering Committee](https://docs.kedro.org/en/latest/contribution/technical_steering_committee.html) describes the detail of how Kedro is maintained, and the team behind the project.
