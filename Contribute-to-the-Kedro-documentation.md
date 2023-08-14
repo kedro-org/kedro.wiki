@@ -2,7 +2,7 @@ You are welcome to contribute to the Kedro documentation if you find something i
 
 You can tell us what we should change or make a PR to change it yourself.
 
-Before you contribute any documentation changes, please read the [Kedro documentation style guidelines](https://github.com/kedro-org/kedro/wiki/Kedro-documentation-style-guide) on the GitHub wiki.
+Before you contribute any documentation changes, please read the [Kedro documentation style guidelines](https://github.com/kedro-org/kedro/wiki/Kedro-documentation-style-guide) on this wiki.
 
 ## How do I rebuild the documentation after I make changes to it?
 
