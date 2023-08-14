@@ -57,4 +57,4 @@ Ask for help over on [GitHub discussions](https://github.com/kedro-org/kedro/dis
 
 ## Kedro documentation style guide
 
-There is a lightweight [documentation style guide](https://github.com/kedro-org/kedro/wiki/Kedro-documentation-style-guide) on Kedro's GitHub wiki.
+We follow a lightweight [documentation style guide](https://github.com/kedro-org/kedro/wiki/Kedro-documentation-style-guide) but we understand that writing English is not an exact science. If you have questions, just ask us on [Slack](https://slack.kedro.org) or raise an issue here on GitHub.
