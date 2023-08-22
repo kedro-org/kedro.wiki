@@ -60,9 +60,7 @@ Do not pass "Go", do not collect £200.
 * Use pipeline as this isn't a proper noun. Tend to lower case except if there is a precedent (see next bullet).
 * Use Hooks (not hooks, except where it's a necessary part of your code example). We are taking our lead from React here, so capitalising despite it not seeming consistent with other rules.
 * Use dataset (not data set, or data-set) for a generic dataset.
- * Use capitalised DataSet when talking about a specific Kedro dataset class e.g. CSVDataSet.
-* Use data catalog for a generic data catalog.
- * Use Data Catalog to talk about the [Kedro Data Catalog](https://docs.kedro.org/en/stable/data/data_catalog.md).
+* Use data catalog for general discussion about a data catalog but capitalise when you are describing the `DataCatalog` class or mention specifically the [Kedro Data Catalog](https://docs.kedro.org/en/stable/data/data_catalog.md).
 
 ### Style
 * Keep your sentences short and easy to read.
