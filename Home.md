@@ -10,8 +10,7 @@ Welcome to the Kedro wiki! These are the pages we have added so far. Feel free t
 - [Contribute to the Kedro documentation](Contribute-to-the-Kedro-documentation)
 - [Kedro documentation style guide](Kedro-documentation-style-guide)
 
-## Kedro architecture
-- [Kedro architecture overview](Architecture#kedro-architecture-overview)
+## FAQs
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
 ## Kedro framework team norms
