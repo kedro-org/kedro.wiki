@@ -8,6 +8,7 @@
 - [Kedro documentation style guide](Kedro-documentation-style-guide)
 
 ## Kedro architecture
+- [[Kedro Principles]]
 - [Kedro architecture overview](Architecture#kedro-architecture-overview)
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
