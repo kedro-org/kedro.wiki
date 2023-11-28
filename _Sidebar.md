@@ -12,10 +12,12 @@
 - [Kedro architecture overview](Architecture#kedro-architecture-overview)
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
+## Developer notes
+- [[Introducing new tools]]
+
 ## Kedro framework team norms
 - [Kedro Framework team norms & ways of working ⭐️](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F)
 - [Kedro Framework Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
-
 
 
 
