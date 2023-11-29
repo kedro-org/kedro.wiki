@@ -13,7 +13,7 @@
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
 ## Developer notes
-- [[Introducing new tools]]
+- [So you just introduced a new add‐on tool, what do you do now?](https://github.com/kedro-org/kedro/wiki/So-you-just-introduced-a-new-add%E2%80%90on-tool,-what-do-you-do-now%3F)
 
 ## Kedro framework team norms
 - [Kedro Framework team norms & ways of working ⭐️](Kedro-Framework-team-norms-&-ways-of-working-⭐%EF%B8%8F)
