@@ -105,12 +105,12 @@ These workflows are required to keep the `main` and the `develop` branches in sy
 ### `label-pr.yml`
 * Triggered by a PR opening on `develop` branch.
 * Labels the PRs on the branch `merge-main-to-develop` with `automerge`. This is required for the `auto-merge-pr.yml` action to identify the sync PRs.
-* NOTE: This workflow runs once the conflicts are resolved.
+* **NOTE:** This workflow runs once the conflicts are resolved.
 * The config for this action is in `.github/labeler.yml`
 
 ### `auto-merge-prs.yml`
 * Scheduled to run every 60 mins
-* **IMPORTANT: ** This action merges **ANY** prs labelled "automerge" with `merge` commits enabled. Therefore, it is important to not incorrectly label PRs as "automerge"
+* **IMPORTANT:** This action merges **ANY** PRs labelled "automerge" with `merge` commits enabled. Therefore, it is important to not incorrectly label PRs as "automerge"
 * Will only merge PRs if the branch protection rules are satisfied.
 
 
