@@ -12,7 +12,8 @@
 - [Kedro architecture overview](Architecture#kedro-architecture-overview)
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
-## Developer notes
+## Developer docs
+- [Creating developer documentation](https://github.com/kedro-org/kedro/wiki/Creating-Developer-Documentation)
 - [Kedro new project creation - how it works](https://github.com/kedro-org/kedro/wiki/Kedro-new-project-creation-%E2%80%90-how-it-works)
 - [The CI Setup: GitHub Actions](https://github.com/kedro-org/kedro/wiki/The-CI-Setup:-GitHub-Actions)
 
