@@ -13,7 +13,7 @@
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
 ## Developer notes
-- [So you just introduced a new add‐on tool, what do you do now?](https://github.com/kedro-org/kedro/wiki/So-you-just-introduced-a-new-add%E2%80%90on-tool,-what-do-you-do-now%3F)
+- [Kedro new project creation - how it works](https://github.com/kedro-org/kedro/wiki/Kedro-new-project-creation-%E2%80%90-how-it-works)
 - [The CI Setup: GitHub Actions](https://github.com/kedro-org/kedro/wiki/The-CI-Setup:-GitHub-Actions)
 
 ## Kedro framework team norms
