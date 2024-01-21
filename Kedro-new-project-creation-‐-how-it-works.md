@@ -72,6 +72,9 @@ Currently, any values provided by CLI flag **will overwrite** any provided in co
 
 Though not required by cookiecutter for our project creation, we require some values to be populated in the new project's `pyproject.toml` for telemetry purposes. This includes the project's Kedro version, the tools selection, and the example pipeline selection. As the user has no way to specify the former, and is not always required to specify the latter two, we set default values to be used instead.
 
+> [!NOTE]
+> When making changes expected in `pyproject.toml`, make sure to update the expected values in `ProjectMetadata()` accordingly
+
 ## Collect cookiecutter arguments and create project
 
 After collecting all the project specifications, we ensure that in the case that a starter was selected, any specified directory and checkout values are passed to cookiecutter to ensure the correct project template is used for creating the project. Additionally, any tools and example pipeline selection will determine which template is used. We collect the path to the correct template project and the specified arguments for cookiecutter, and call `cookiecutter()` to create the project.
