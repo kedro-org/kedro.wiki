@@ -14,7 +14,7 @@ The `kedro new` command allows users to create a new project. This project can b
 
 Invoking the command will trigger the following execution path:
 
-![image](https://github.com/kedro-org/kedro/assets/90615669/4d7e516d-b4c1-46fd-ad99-a37cf4d51914)
+![image](https://github.com/kedro-org/kedro/assets/90615669/df5930d7-d06b-4689-b0a2-843b888e534b)
 <sup><sub>[Link to the Miro board](https://miro.com/app/board/uXjVN3VgCR8=/?share_link_id=33726515044)
 
 Let's explore this in a little more detail.</sub></sup>
