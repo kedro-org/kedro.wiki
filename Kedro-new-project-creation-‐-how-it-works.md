@@ -34,7 +34,7 @@ After this validation the directory and path to project template are updated acc
 
 ## Setup cookiecutter
 
-First, we fetch the path to a cookiecutter template project directory. In this template project, we look at any `prompts.yml` in the template and collect the prompts required for the project. If the user's desired project name, tools selection, or example code selection has already been provided through the command flags, we validate them and delete those prompts from the collection.
+First, we fetch the path to a cookiecutter template project directory. In this template project, we look at any `prompts.yml` in the template and collect the prompts required for the project. If the user's desired project name, tools selection, or example code selection has already been provided through the command flags, we validate them and delete the respective prompts from the collection.
 
 With the collection of necessary prompts, the execution proceeds to the next step.
 
@@ -63,10 +63,7 @@ To proceed, we must first check if a config file is included. If one is included
 
 ## Update cookiecutter's extra_context with CLI values 
 
-Currently, any values provided by CLI flag **will overwrite** any provided in config (remember user prompts won't ask for any input if values were provided in the CLI). Tools provided via CLI are parsed into a list of the full tool names. **Incorrect selections do not trigger any errors, and rather, are ignored.**
-
-> [!WARNING] 
-> Without validating CLI values, if all provided values are incorrect, they will just be ignored (and if none are provided in config, none will be used). Should we consider informing the user of an invalid tools selection provided to the CLI flag?
+Currently, any values provided by CLI flag **will overwrite** any provided in config (remember user prompts won't ask for any input if values were provided in the CLI). Tools provided via CLI are parsed into a list of the full tool names.
 
 ## Set default for required fields
 
