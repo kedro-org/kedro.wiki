@@ -101,17 +101,25 @@ These workflows are required to keep the `main` and the `develop` branches in sy
 * Uses the same script previously used by CircleCI (`tools/github_actions/merge.sh`)
 * Merges the commits on `main` to `develop` if there are no conflicts
 * Raises a PR if there are conflicts.
-
-### `label-pr.yml`
-* Triggered by a PR opening on `develop` branch.
-* Labels the PRs on the branch `merge-main-to-develop` with `automerge`. This is required for the `auto-merge-pr.yml` action to identify the sync PRs.
-* **NOTE:** This workflow runs once the conflicts are resolved.
-* The config for this action is in `.github/labeler.yml`
+* Note: Uses `GH_TAGGING_TOKEN` as credentials which is a PAT that belongs to the admin.
 
 ### `auto-merge-prs.yml`
 * Scheduled to run every 60 mins
-* **IMPORTANT:** This action merges **ANY** PRs labelled "automerge" with `merge` commits enabled. Therefore, it is important to not incorrectly label PRs as "automerge"
-* Will only merge PRs if the branch protection rules are satisfied.
+* Uses the same script previously used by CircleCI [`tools/github_actions/attempt_merge_pr.sh`
+* Merges a PR that is open and approved from `merge-main-to-develop` branch to `develop`.
+* Note: Uses `GH_TAGGING_TOKEN` as credentials which is a PAT that belongs to the admin.
+
+**[OUTDATED]**
+> ### `label-pr.yml`
+> * Triggered by a PR opening on `develop` branch.
+> * Labels the PRs on the branch `merge-main-to-develop` with `automerge`. This is required for the `auto-merge-pr.yml` action to identify the sync PRs.
+> * **NOTE:** This workflow runs once the conflicts are resolved.
+> * The config for this action is in `.github/labeler.yml`
+
+> ### `auto-merge-prs.yml`
+> * Scheduled to run every 60 mins
+> * **IMPORTANT:** This action merges **ANY** PRs labelled "automerge" with `merge` commits enabled. Therefore, it is important to not incorrectly label PRs as "automerge"
+> * Will only merge PRs if the branch protection rules are satisfied.
 
 
 
