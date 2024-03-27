@@ -22,8 +22,8 @@
 - [Kedro Framework Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
 
 
-
-  
+## Research insights & summaries
+- [Insights and opportunities related to helping Kedro impact more users](https://github.com/kedro-org/kedro/wiki/Insights-and-opportunities-related-to-helping-Kedro-impact-more-users)
 
   
 
