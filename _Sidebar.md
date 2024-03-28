@@ -13,7 +13,7 @@
 - [Frequently asked questions](FAQ#frequently-asked-questions)
 
 ## Technical docs
-- 
+- [Credentials in Kedro](https://github.com/kedro-org/kedro/wiki/Credentials-in-kedro)
 
 ## Developer docs
 - [Creating developer documentation](https://github.com/kedro-org/kedro/wiki/Creating-Developer-Documentation)
