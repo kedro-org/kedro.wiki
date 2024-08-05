@@ -1,6 +1,6 @@
 After a long discussion, we wrote this set of principles to summarise our development philosophy and to guide us through future decisions about Kedro.
 
-### 1. Modularity at the core ️📦
+### 1. Modularity at the core 📦
 Modularity allows for easy construction, flexible arrangements and reusability of components, resulting in an extensible and customisable system. Kedro is built around the idea of enabling modular data engineering and data science code. To make this possible, we take this as our core tenet and make sure Kedro’s own components are modular and independent of each other as much as possible. Each component has clearly defined responsibilities and narrow interfaces. We aim to make most of our components highly decoupled from each other and ensure they can be used on their own.
 
 ### 2. Grow beginners into experts 🌱
