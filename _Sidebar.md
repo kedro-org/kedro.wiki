@@ -29,6 +29,7 @@
 - [Insights and opportunities related to helping Kedro impact more users](https://github.com/kedro-org/kedro/wiki/Insights-and-opportunities-related-to-helping-Kedro-impact-more-users)
 - [Research summary of insights for improving Kedro's value](https://github.com/kedro-org/kedro/wiki/Research-summary-of-insights-for-improving-Kedro's-value)
 - [[Synthesis of research related to deployment of Kedro to modern MLOps platforms]]
+- [[Market research on versioning tools]]
 
   
 
