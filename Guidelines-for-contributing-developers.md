@@ -46,23 +46,20 @@ Once the above commands have executed successfully, do a sanity check to ensure 
 make test
 ```
 
-If the tests in `tests/extras/datasets/spark` are failing, and you are not planning to work on [Spark](https://spark.apache.org) related features, then you can run a reduced test suite that excludes them. Do this by executing `make test-no-spark`.
-|:-|
 
 ## Get started: areas of contribution
 
 Once you are ready to contribute, a good place to start is to take a look at the `good first issues` and `help wanted issues` on [GitHub](https://github.com/kedro-org/kedro/issues).
 
-We focus on three areas for contribution: `core`, `extras` and `plugin`:
+We focus on two areas for contribution: `core` and `plugin`:
 
 - `core` refers to the primary Kedro library. Read the [`core` contribution process](#core-contribution-process) for details.
-- `extras` refers to features that could be added to `core` that do not introduce too many dependencies or require new Kedro CLI commands to be created. Read the [`extras` contribution process](#extras-contribution-process) for more information.
 - [`plugin`](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](https://docs.kedro.org/en/stable/extend_kedro/custom_datasets.html) to the `kedro-datasets` package. The [`plugin` development documentation](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) contains guidance on how to design and develop a Kedro `plugin`.
 
 
 ### `core` contribution process
 
-Typically, we only accept small contributions to the `core` Kedro library, but we accept new features as plugins or additions to the [`extras`](https://github.com/kedro-org/kedro/tree/main/kedro/extras) module.
+Typically, we only accept small contributions to the `core` Kedro library.
 
 To contribute:
 
@@ -82,27 +79,6 @@ To contribute:
 5. Await reviewer comments.
 6. Update the PR according to the reviewer's comments.
 7. Your PR will be merged by the Kedro team once all the comments are addressed.
-
-We will work with you to complete your contribution, but we reserve the right to take over abandoned PRs.
-|:-|
-
-### `extras` contribution process
-
-You can add new work to `extras` if you do not need to create a new Kedro CLI command:
-
-1. Create an [issue](https://github.com/kedro-org/kedro/issues) describing your contribution.
-2. Work in [`extras`](https://github.com/kedro-org/kedro/tree/main/kedro/extras) and create a feature branch on your forked repository and push all your local changes to that feature branch.
-3. Before you submit a pull request, please ensure that unit tests, end-to-end (E2E) tests and linters are passing for your changes by running `make test`,`make e2e-tests` and `make lint` locally, have a look at the section [development set up](#before-you-start-development-set-up) section above.
-4. Include a `README.md` with instructions on how to use your contribution.
-5. Is your change [non-breaking and backwards-compatible](Backwards-compatibility-and-breaking-changes)?
-   <ol type="a">
-     <li>For backwards compatible changes, open a PR against the <code>kedro-org:main</code> branch from your feature branch.</li>
-     <li>For changes that are NOT backwards compatible, open a PR against the <code>kedro-org:develop</code> branch from your feature branch.</li>
-   </ol>
-
-6. Reference your issue in the PR description (e.g., `Resolves #<issue-number>`).
-7. Await review comments, then update the PR according to the reviewer's comments.
-8. Your PR will be merged by the Kedro team once all the comments are addressed.
 
 We will work with you to complete your contribution, but we reserve the right to take over abandoned PRs.
 |:-|
@@ -127,9 +103,6 @@ Ensure that your PR builds cleanly before you submit it, by running the CI/CD ch
 * `make lint`: PEP-8 Standards (`ruff`, `black`)
 * `make test`: unit tests, 100% coverage (`pytest`, `pytest-cov`)
 * `make e2e-tests`: end-to-end tests (`behave`)
-
-If Spark/PySpark/Hive tests for datasets are failing it might be due to the lack of Java>8 support from Spark. You can try using `export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)` which [works under macOS or other workarounds](https://stackoverflow.com/questions/53583199/spark-error-unsupported-class-file-major-version).
-|:-|
 
 We place [conftest.py](https://docs.pytest.org/en/latest/reference/fixtures.html) files in some test directories to make fixtures reusable by any tests in that directory. If you need to see which test fixtures are available and where they come from, you can issue the following command `pytest --fixtures path/to/the/test/location.py`.
 |:-|
