@@ -43,6 +43,8 @@ Once the above commands have executed successfully, do a sanity check to ensure 
 make test
 ```
 
+Note: If you are working on `kedro-datasets`, you may need [additional system dependencies
+](https://github.com/kedro-org/kedro-plugins/blob/312bd9940aca3f2f492269bb43922c4e0671a4aa/.gitpod.yml#L22-L25). If you find the unrelated tests failing, you can either install all the dependencies, or simply go to the PR and check if CI is failing.
 
 ## Get started: areas of contribution
 
