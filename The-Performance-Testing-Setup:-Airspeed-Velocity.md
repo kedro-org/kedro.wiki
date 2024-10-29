@@ -12,6 +12,6 @@ The benchmark result is updated when new commit arrives `main`, it triggers the 
 
 The benchmark can also be run locally using [asv](https://github.com/kedro-org/kedro/blob/main/kedro_benchmarks/README.md), the source code lives with the `kedro` repository
 
-## How to use the Pipeline Test?
+# How to use the Pipeline Test?
 [WIP]
 
