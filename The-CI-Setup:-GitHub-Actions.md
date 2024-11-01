@@ -96,6 +96,7 @@ Here's a diagram to visualise the release workflow of `kedro` and `kedro-starter
 # The Sync and Merge Setup
 These workflows are required to keep the `main` and the `develop` branches in sync automatically. The diagram below illustrates the workflows and how they work together. 
 ![GitHub Actions Setup - Frame 3](https://github.com/kedro-org/kedro/assets/110245118/09080d75-e224-4dab-b2c2-a67d795a96be)
+
 ### `sync.yml`
 * Scheduled to run every 30 mins
 * Uses the same script previously used by CircleCI (`tools/github_actions/merge.sh`)
@@ -122,4 +123,9 @@ These workflows are required to keep the `main` and the `develop` branches in sy
 > * Will only merge PRs if the branch protection rules are satisfied.
 
 
-
+## Wizard Workflows 
+### `label-community-issues.yml`
+* Runs every time a new issue is created
+* Checks if the issue author is part of `kedro-org`
+* If the author is not part of the org, the issue is tagged with the "Community" label
+* The issue then also gets automatically added to the Kedro Wizard project board
