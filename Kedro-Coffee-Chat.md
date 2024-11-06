@@ -1,8 +1,5 @@
 # ☕️ Kedro Coffee Chat 🔶
 
-We appreciate our community and want to stay connected.
-For that, we offer a public Coffee Chat format where we share updates and cool stuff around Kedro once every two weeks and give you time to ask your questions live.
-
 ### Outline
 
 - `:00-:20` Demo (Kedro team or guest will showcase something useful or cool)
