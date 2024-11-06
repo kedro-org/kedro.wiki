@@ -129,3 +129,9 @@ These workflows are required to keep the `main` and the `develop` branches in sy
 * Checks if the issue author is part of `kedro-org`
 * If the author is not part of the org, the issue is tagged with the "Community" label
 * The issue then also gets automatically added to the Kedro Wizard project board
+
+
+### `no-response.yml`
+* Scheduled to run at five minutes after the hour, every hour.
+* Checks for responses from the original author on any issues labelled with `"support: needs more info"`.
+* If the author doesn't respond within 14 days, the issue is automatically closed.  
