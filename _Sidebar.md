@@ -33,3 +33,6 @@
 - [[Market research on versioning tools]]
 - [[Versioning research]]
 
+## ☕️ Kedro Coffee Chat 🔶
+- [Kedro Coffee Chat format](https://github.com/kedro-org/kedro/wiki/Kedro-Coffee-Chat)
+
