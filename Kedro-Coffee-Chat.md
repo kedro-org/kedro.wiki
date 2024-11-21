@@ -17,7 +17,7 @@ Follow our Slack [announcement channel](https://kedro-org.slack.com/archives/C03
 
 ### Upcoming topics
 
-| Date        | Topic |
+| Date        | Topic   |
 | ----------- | ------- |
 | 8 Nov 2024  | Community update: Introducing Kedro Coffee Chat + top 10 features added to the Kedro ecosystem in 2024 |
 | 22 Nov 2024 | Technical UX Design in Kedro |
