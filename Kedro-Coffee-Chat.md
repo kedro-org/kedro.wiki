@@ -22,4 +22,5 @@ Follow our Slack [announcement channel](https://kedro-org.slack.com/archives/C03
 | 8 Nov 2024  | Introducing Kedro Coffee Chat + top 10 features added to the Kedro ecosystem in 2024 |
 | 22 Nov 2024 | Technical UX Design in Kedro |
 | 6 Dec 2024 | End-to-end Machine Learning with Kedro and open-source |
+| 20 Dec 2024 | Data and pipeline versioning with Kedro and DVC |
 
