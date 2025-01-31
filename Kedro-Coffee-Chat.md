@@ -24,4 +24,5 @@ Follow our Slack [announcement channel](https://kedro-org.slack.com/archives/C03
 | 6 Dec 2024 | End-to-end Machine Learning with Kedro and open-source |
 | 20 Dec 2024 | Data and pipeline versioning with Kedro and DVC |
 | 17 Jan 2025 | Future way of Experiment Tracking on Kedro |
+| 31 Jan 2025 | Project templates with Kedro and cookiecutter |
 
