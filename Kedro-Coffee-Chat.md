@@ -5,24 +5,26 @@
 - `:00-:20` Demo (Kedro team or guest will showcase something useful or cool)
 - `:20-:30` Q&A (Ask Us Anything!)
 
-_🔓 these sessions are public and we welcome anyone to join 🔓_
+_📣 These sessions are public and we welcome anyone to join! 📣_ Find them on our channels:
+
+- YouTube https://www.youtube.com/@kedro-python
+- LinkedIn https://www.linkedin.com/company/kedro-python/
+
+If you want to follow up after the stream, join [our Slack community](http://slack.kedro.org)!
 
 ### Rules
 
-- We record the demo part for further sharing with the community.
-- "There is no such thing as a silly question".
-- Every time a live demo fails, clap.
+- There is no such thing as a silly question!
+- Sometimes live demos fail! If it happens, send some positive energy to our presenter 💕
 
-Follow our Slack [announcement channel](https://kedro-org.slack.com/archives/C03RKAQ0MGQ) to check Kedro Coffee Chat announcements and access demo recordings.
-
-### Upcoming topics
+### Past topics
 
 | Date        | Topic   |
 | ----------- | ------- |
-| 8 Nov 2024  | Introducing Kedro Coffee Chat + top 10 features added to the Kedro ecosystem in 2024 |
-| 22 Nov 2024 | Technical UX Design in Kedro |
+| 14 Feb 2025 | [Deploy your Kedro pipelines to Databricks](https://www.youtube.com/live/9ZttTN6zDM0?si=4FFVnf-jMQQUFdrU) |
+| 31 Jan 2025 | [Data science templates with Kedro and cookiecutter](https://www.youtube.com/live/LGk0gBN8xzc?si=zsffae5uYujoAFy8) |
+| 17 Jan 2025 | [Experiment Tracking with Kedro and MLflow](https://www.youtube.com/live/Az_6UKqbznw?si=7e1jhK7EFUf2qlUo) |
+| 20 Dec 2024 | [Data and pipeline versioning with Kedro and DVC](https://www.youtube.com/live/N9zOw7kAZiI?si=iBKksvNP-yhqOYCy) |
 | 6 Dec 2024 | End-to-end Machine Learning with Kedro and open-source |
-| 20 Dec 2024 | Data and pipeline versioning with Kedro and DVC |
-| 17 Jan 2025 | Future way of Experiment Tracking on Kedro |
-| 31 Jan 2025 | Project templates with Kedro and cookiecutter |
-
+| 22 Nov 2024 | Technical UX Design in Kedro |
+| 8 Nov 2024  | Introducing Kedro Coffee Chat + top 10 features added to the Kedro ecosystem in 2024 |
