@@ -33,6 +33,7 @@
 - [[Market research on versioning tools]]
 - [[Versioning research]]
 - [[Research summary of insights for redesigning Kedro's data catalog API]]
+- [[Research on Deployment]]
 
 ## ☕️ Kedro Coffee Chat 🔶
 - [Kedro Coffee Chat format](https://github.com/kedro-org/kedro/wiki/Kedro-Coffee-Chat)
