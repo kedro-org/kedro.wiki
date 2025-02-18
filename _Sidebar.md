@@ -32,6 +32,7 @@
 - [[Synthesis of research related to deployment of Kedro to modern MLOps platforms]]
 - [[Market research on versioning tools]]
 - [[Versioning research]]
+- [[Research summary of insights for redesigning Kedro's data catalog API]]
 
 ## ☕️ Kedro Coffee Chat 🔶
 - [Kedro Coffee Chat format](https://github.com/kedro-org/kedro/wiki/Kedro-Coffee-Chat)
