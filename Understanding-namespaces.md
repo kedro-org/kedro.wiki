@@ -29,7 +29,7 @@ In order to make the explanation crystal clear, I will use an analogy that hopef
    - **python variable ~= temp folder**
  - **top-level pipelines** ~= all the **folders at the root of your computer**, i.e. `/Applications`, `/Users`, `/Library`, `/System` and others on macOS
  - `__default__ = de + ds` ~= **copying the files and folders** from the temp folder `de` and **the files and folders** from the temp folder `ds` into the folder `__default__`
- - `__default__ = pipeline(de, namespace='de') + ds` ~= **copying the whole folder** `de` and **the files and fodlers** from `ds` into `__default__`
+ - `__default__ = pipeline(de, namespace='de') + ds` ~= **copying the whole folder** `de` and **the files and folders** from `ds` into `__default__`
  - `__default__ = pipeline(de, namespace='de') + pipeline(ds, namespace='ds')` ~= copying folders `de` and `ds` into `__default__`
  - modular pipeline created with `kedro pipeline create` ~= a **physical folder with paper documents** (files) you haven't scanned in your computer yet.
  - `kedro pipeline list` ~= `ls -d /*/`, or **list all directories in the root** of your computer
