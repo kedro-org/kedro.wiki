@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 28 Feb 2025 | [Group your Kedro pipelines using namespaces]() |
 | 14 Feb 2025 | [Deploy your Kedro pipelines to Databricks](https://www.youtube.com/live/9ZttTN6zDM0?si=4FFVnf-jMQQUFdrU) |
 | 31 Jan 2025 | [Data science templates with Kedro and cookiecutter](https://www.youtube.com/live/LGk0gBN8xzc?si=zsffae5uYujoAFy8) |
 | 17 Jan 2025 | [Experiment Tracking with Kedro and MLflow](https://www.youtube.com/live/Az_6UKqbznw?si=7e1jhK7EFUf2qlUo) |
