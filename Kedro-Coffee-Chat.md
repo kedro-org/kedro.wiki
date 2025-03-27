@@ -21,7 +21,8 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
-| 28 Feb 2025 | [Create a GenAI Chatbot with Kedro](https://www.youtube.com/watch?v=rgmANk-QwYg) |
+| 28 Mar 2025 | [Unlock Data Versioning with Kedro, Delta and Iceberg](https://www.youtube.com/watch?v=zBbdsVZpLDo) |
+| 14 Mar 2025 | [Create a GenAI Chatbot with Kedro](https://www.youtube.com/watch?v=rgmANk-QwYg) |
 | 28 Feb 2025 | [Group your Kedro pipelines using namespaces](https://www.youtube.com/watch?v=xaQDx-BNcdU) |
 | 14 Feb 2025 | [Deploy your Kedro pipelines to Databricks](https://www.youtube.com/live/9ZttTN6zDM0?si=4FFVnf-jMQQUFdrU) |
 | 31 Jan 2025 | [Data science templates with Kedro and cookiecutter](https://www.youtube.com/live/LGk0gBN8xzc?si=zsffae5uYujoAFy8) |
