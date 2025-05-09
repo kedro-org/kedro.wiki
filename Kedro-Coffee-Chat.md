@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 09 May 2025 | [Visualise data pipelines in ReactJS with Kedro-Viz](https://www.youtube.com/live/Z9htQQsdIS0?si=DBo_H5qQV1cWif0v) |
 | 11 Apr 2025 | [The Road to Kedro 1.0](https://www.youtube.com/live/57EdTfKycos?si=7MUA52HZrRA9t8Tq) |
 | 28 Mar 2025 | [Unlock Data Versioning with Kedro, Delta and Iceberg](https://www.youtube.com/watch?v=zBbdsVZpLDo) |
 | 14 Mar 2025 | [Create a GenAI Chatbot with Kedro](https://www.youtube.com/watch?v=rgmANk-QwYg) |
