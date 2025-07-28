@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 18 July 2025| [Create a refactoring agent with Kedro and LangGraph](https://www.youtube.com/watch?v=cP03sRMpzGY) |
 | 04 Jul 2025 | [Extend your Kedro project using Hooks](https://www.youtube.com/watch?v=Xf8pYbJd1qg) |
 | 23 May 2025 | [Kedro 1.0 survey results](https://www.youtube.com/live/Go5zfj6vT94?si=QO6lNICn-fInDqWR) |
 | 09 May 2025 | [Visualise data pipelines in ReactJS with Kedro-Viz](https://www.youtube.com/live/Z9htQQsdIS0?si=DBo_H5qQV1cWif0v) |
