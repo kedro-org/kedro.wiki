@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 15 Aug 2025 | [New to Kedro? Start Here!](https://www.youtube.com/watch?v=P4o7n-TnL5o) |
 | 01 Aug 2025 | [Kedro 1.0.0. Stable at the core. Ready for more!](https://www.youtube.com/watch?v=LVoD4NfZzPA) |
 | 18 July 2025| [Create a refactoring agent with Kedro and LangGraph](https://www.youtube.com/watch?v=cP03sRMpzGY) |
 | 04 Jul 2025 | [Extend your Kedro project using Hooks](https://www.youtube.com/watch?v=Xf8pYbJd1qg) |
