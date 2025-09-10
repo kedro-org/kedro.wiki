@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 12 Sep 2025 | [Kedro Pipelines: Publish and Share in Minutes](https://www.youtube.com/watch?v=eGF94OMeNdw) |
 | 29 Aug 2025 | [Explore Kedro’s New DataCatalog: Tips & Tricks for Developers](https://www.youtube.com/watch?v=naKS-YOmfL0) |
 | 15 Aug 2025 | [New to Kedro? Start Here!](https://www.youtube.com/watch?v=P4o7n-TnL5o) |
 | 01 Aug 2025 | [Kedro 1.0.0. Stable at the core. Ready for more!](https://www.youtube.com/watch?v=LVoD4NfZzPA) |
@@ -36,6 +37,6 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 | 31 Jan 2025 | [Data science templates with Kedro and cookiecutter](https://www.youtube.com/live/LGk0gBN8xzc?si=zsffae5uYujoAFy8) |
 | 17 Jan 2025 | [Experiment Tracking with Kedro and MLflow](https://www.youtube.com/live/Az_6UKqbznw?si=7e1jhK7EFUf2qlUo) |
 | 20 Dec 2024 | [Data and pipeline versioning with Kedro and DVC](https://www.youtube.com/live/N9zOw7kAZiI?si=iBKksvNP-yhqOYCy) |
-| 6 Dec 2024 | End-to-end Machine Learning with Kedro and open-source |
+| 6 Dec 2024  | End-to-end Machine Learning with Kedro and open-source |
 | 22 Nov 2024 | Technical UX Design in Kedro |
 | 8 Nov 2024  | Introducing Kedro Coffee Chat + top 10 features added to the Kedro ecosystem in 2024 |
