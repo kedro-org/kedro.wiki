@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 10 Oct 2025 | [Kedro + LangGraph: Easy Agentic Workflows](https://www.youtube.com/watch?v=U-5CYb7NIj4) |
 | 12 Sep 2025 | [Kedro Pipelines: Publish and Share in Minutes](https://www.youtube.com/watch?v=eGF94OMeNdw) |
 | 29 Aug 2025 | [Explore Kedro’s New DataCatalog: Tips & Tricks for Developers](https://www.youtube.com/watch?v=naKS-YOmfL0) |
 | 15 Aug 2025 | [New to Kedro? Start Here!](https://www.youtube.com/watch?v=P4o7n-TnL5o) |
