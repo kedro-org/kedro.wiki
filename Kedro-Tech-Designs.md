@@ -1,0 +1,12 @@
+Kedro Tech Design sessions are held on a **weekly basis (usually on Wednesdays)**.  
+During these sessions, we discuss and review **technical proposals** that shape Kedro’s evolution.  
+Members of the **Technical Steering Committee (TSC)** and contributors from the Kedro community participate to provide feedback, align decisions, and agree on next steps.
+
+---
+
+## 🗕️ Tech Design Log
+
+| Date | Title | Presenter | Recording / Notes |
+|------|--------|------------|-------------------|
+|  |  |  |  |
+|2025-10-08|Optional native Pydantic-based validation for Kedro parameters|Joel|recording [here](https://zoom.us/rec/play/_KqGArJXcBBWPG8ltI-Lgnclz3Dzz_YQk_LqcntmXXQQQ5P3PpEH7ZfSCRl3MqtAdEulcyVT66g8Jwpi.czS6uZ47laUU5JKW?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2Fk65PZQB68pEutehg9mrJPitlhC8Q3QeJy8brK5enCcMaTDt825sB3fqWvD8-WSoP.h6dsNrydRDQ-1saQ) and the summary [in the issue comment](https://github.com/kedro-org/kedro/issues/5110#issuecomment-3382350452)|
