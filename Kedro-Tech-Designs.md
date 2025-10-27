@@ -10,5 +10,5 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 |------|--------|------------|-------------------|
 |2025-11-05|Understanding conversion in the developer journey of Kedro|Elijah|[github](https://github.com/kedro-org/kedro/issues/5058)|
 |2025-10-29| SparkDataset | Sajid |  |
-|2025-10-22| Ordeq |Simon Brugman|  |
+|2025-10-22| Ordeq |Simon Brugman| recording [here](https://zoom.us/rec/share/zZaKWHY2Gnh4GYVB-CB3TRm3xmq6pIiQxQudrSDgYnOT-tywNWGGOuSCeg7Zk0M1.RSkRlhIN49a7bsCn) and the summary [in the GH discussion](https://github.com/kedro-org/kedro/discussions/5174) |
 |2025-10-08|Optional native Pydantic-based validation for Kedro parameters|Joel|recording [here](https://zoom.us/rec/play/_KqGArJXcBBWPG8ltI-Lgnclz3Dzz_YQk_LqcntmXXQQQ5P3PpEH7ZfSCRl3MqtAdEulcyVT66g8Jwpi.czS6uZ47laUU5JKW?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2Fk65PZQB68pEutehg9mrJPitlhC8Q3QeJy8brK5enCcMaTDt825sB3fqWvD8-WSoP.h6dsNrydRDQ-1saQ) and the summary [in the issue comment](https://github.com/kedro-org/kedro/issues/5110#issuecomment-3382350452)|
