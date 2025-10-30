@@ -41,3 +41,6 @@
 ## 🧠 Kedro Tech Designs 🔶
 - [Tech Design Log and Line-up](https://github.com/kedro-org/kedro/wiki/Kedro-Tech-Designs)
 
+## 🏁 Kedro Sprint Demo 🔶
+- [Sprint Demo Log](https://github.com/kedro-org/kedro/wiki/Sprint-Demo)
+
