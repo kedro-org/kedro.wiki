@@ -8,7 +8,8 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 
 | Date | Title | Presenter | Recording / Notes |
 |------|--------|------------|-------------------|
-|2025-11-19|Understanding conversion in the developer journey of Kedro|Elijah|[github](https://github.com/kedro-org/kedro/issues/5058)|
+|2025-11-26|Understanding conversion in the developer journey of Kedro|Elijah|[github](https://github.com/kedro-org/kedro/issues/5058)|
+|2025-11-19|Kedro mcp agent|Dmitry|[github](https://github.com/DimedS/kedro-mcp-agent)|
 |2025-11-12|Introduce an official mechanism for shipping experimental features in Kedro|Elena|[github](https://github.com/kedro-org/kedro/issues/5189#issuecomment-3522661782)|
 |2025-11-12|The spike on pydantic parameter validation|Ravi|[github](https://github.com/kedro-org/kedro/issues/5161#issuecomment-3522637519)|
 |2025-10-29| Approaches for benchmarking LLM outputs and tracking improvement over time | Deepyaman | [summary of the meeting here](https://github.com/kedro-org/kedro/issues/5188#issuecomment-3473411189). |
