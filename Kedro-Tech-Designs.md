@@ -8,6 +8,7 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 
 | Date | Title | Presenter | Recording / Notes |
 |------|--------|------------|-------------------|
+|2025-12-03|Support user-injectable node preview function|Ravi|[github](https://github.com/kedro-org/kedro/issues/5190)|
 |2025-12-03|Understanding conversion in the developer journey of Kedro|Elijah|[github](https://github.com/kedro-org/kedro/issues/5058)|
 |2025-11-19|Kedro mcp agent|Dmitry|[github](https://github.com/kedro-org/kedro/issues/5219#issuecomment-3557568295)|
 |2025-11-12|Introduce an official mechanism for shipping experimental features in Kedro|Elena|[github](https://github.com/kedro-org/kedro/issues/5189#issuecomment-3522661782)|
