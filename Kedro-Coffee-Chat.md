@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 05 Dec 2025 | [Building a Cyberpunk 2077 Knowledge Base with Kedro + LangChain](https://www.youtube.com/watch?v=L4NRorVTC5w) |
 | 07 Nov 2025 | [A Sneak Peek into the Future of Building with Kedro](https://www.youtube.com/watch?v=0S8hl3q3CBY) |
 | 10 Oct 2025 | [Kedro + LangGraph: Easy Agentic Workflows](https://www.youtube.com/watch?v=U-5CYb7NIj4) |
 | 12 Sep 2025 | [Kedro Pipelines: Publish and Share in Minutes](https://www.youtube.com/watch?v=eGF94OMeNdw) |
