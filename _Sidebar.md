@@ -21,9 +21,9 @@
 - [The CI Setup: GitHub Actions](https://github.com/kedro-org/kedro/wiki/The-CI-Setup:-GitHub-Actions)
 - [The Performance Test Setup: Airspeed Velocity](https://github.com/kedro-org/kedro/wiki/The-Performance-Testing-Setup)
 
-## Kedro framework team norms
+## Kedro team norms
 - [Kedro team norms & ways of working ⭐️](Kedro-team-norms-&-ways-of-working-⭐%EF%B8%8F)
-- [Kedro Framework Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
+- [Kedro Pull Request and Review team norms ✍️](Kedro-Framework-Pull-Request-and-Review-team-norms-✍%EF%B8%8F)
 
 
 ## Research insights & summaries
