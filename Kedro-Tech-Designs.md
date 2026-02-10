@@ -8,6 +8,7 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 
 | Date | Title | Presenter | Recording / Notes |
 |------|--------|------------|-------------------|
+|2026-01-21|Kedro Server - API Layer|Dmitry|[github and recording](https://github.com/kedro-org/kedro/pull/5368)|
 |2026-01-21|Pipeline & Session Performance|Laura|[github and recording](https://github.com/kedro-org/kedro/issues/5354#issuecomment-3852848579)|
 |2026-01-21|Roadmap discussion|Alice||
 |2026-01-14|KedroService Sessions|Rashida|[github](https://github.com/kedro-org/kedro/issues/5262)|
