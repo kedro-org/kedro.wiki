@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 13 Feb 2026 | [Making Kedro Easier to Learn: Demo Series & Pipeline Builder](https://www.youtube.com/watch?v=qOm6GNBayqQ) |
 | 30 Jan 2026 | [Agentic Candidate Screening with Kedro & CrewAI](https://www.youtube.com/watch?v=CbkwSWSf4zc) |
 | 16 Jan 2026 | [From Prompt to Slides: Agentic Workflows with Kedro & AutoGen](https://www.youtube.com/watch?v=PkwFgQc5CqA) |
 | 19 Dec 2025 | [Kedro’s GenAI Journey: Highlights from the Year](https://www.youtube.com/watch?v=Id6b7aVyWyA) |
