@@ -8,7 +8,9 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 
 | Date | Title | Presenter | Recording / Notes |
 |------|--------|------------|-------------------|
-|2026-02-11|Kedro Inspection API — Architecture|Ravi|[github and recording](https://github.com/kedro-org/kedro/issues/5266#issuecomment-3911237440)|
+|2026-02-25|Integrate LLM evaluation frameworks|Elena|[github and recording](https://github.com/kedro-org/kedro/issues/5036)|
+|2026-02-25|Kedro Session|Ankita|[github and recording](https://github.com/kedro-org/kedro/issues/5266#issuecomment-3911237440)|
+|2026-02-18|Kedro Inspection API — Architecture|Ravi|[github and recording](https://github.com/kedro-org/kedro/issues/5266#issuecomment-3911237440)|
 |2026-02-11|Kedro Server - API Layer|Dmitry|[github and recording](https://github.com/kedro-org/kedro/pull/5368)|
 |2026-02-04|Pipeline & Session Performance|Laura|[github and recording](https://github.com/kedro-org/kedro/issues/5354#issuecomment-3852848579)|
 |2026-01-21|Roadmap discussion|Alice||
