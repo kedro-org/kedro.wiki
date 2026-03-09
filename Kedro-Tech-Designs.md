@@ -8,6 +8,7 @@ Members of the **Technical Steering Committee (TSC)** and contributors from the 
 
 | Date | Title | Presenter | Recording / Notes |
 |------|--------|------------|-------------------|
+|2026-03-11|High Level Comparison Between Temporal, Celery and Kedro|Elena|[github and recording](https://github.com/McK-Internal/kedro-internal/issues/36)|
 |2026-02-25|Integrate LLM evaluation frameworks|Elena|[github and recording](https://github.com/kedro-org/kedro/issues/5036)|
 |2026-02-25|Kedro Session|Ankita|[github and recording](https://github.com/kedro-org/kedro/issues/5266#issuecomment-3911237440)|
 |2026-02-18|Kedro Inspection API — Architecture|Ravi|[github and recording](https://github.com/kedro-org/kedro/issues/5266#issuecomment-3911237440)|
