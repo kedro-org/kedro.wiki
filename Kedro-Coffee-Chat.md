@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 10 Apr 2026 | [Ship GenAI with Confidence: Evaluation Pipelines with Kedro and Langfuse](https://www.youtube.com/watch?v=7uZ-eiw43i0) |
 | 27 Mar 2026 | [Let AI Agents Manage Your ML and Data Pipelines with Kedro and MCP](https://www.youtube.com/watch?v=ZjZUMGPMQ0k) |
 | 13 Mar 2026 | [Databricks & SparkDatasetV2: Modern Workflows with Kedro](https://www.youtube.com/watch?v=kmWTReVDjRM) |
 | 13 Feb 2026 | [Making Kedro Easier to Learn: Demo Series & Pipeline Builder](https://www.youtube.com/watch?v=qOm6GNBayqQ) |
