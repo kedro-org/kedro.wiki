@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 22 May 2026 | [Should AI Write Your Docs? A Team Discussion](https://www.youtube.com/watch?v=5NDeTIyjBoo) |
 | 08 May 2026 | [Spec-Driven Development for Data Practitioners](https://www.youtube.com/watch?v=rNYRe3nGPQA) |
 | 24 Apr 2026 | [Now serving: Exposing Kedro Pipelines over HTTP](https://www.youtube.com/watch?v=4ygwCQdX6PE) |
 | 10 Apr 2026 | [Ship GenAI with Confidence: Evaluation Pipelines with Kedro and Langfuse](https://www.youtube.com/watch?v=7uZ-eiw43i0) |
