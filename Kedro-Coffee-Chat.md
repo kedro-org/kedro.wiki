@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 19 Jun 2026 | [GraphRAG with Kedro](https://www.youtube.com/watch?v=--DfHOWTLR8) |
 | 05 Jun 2026 | [Kedro in VS Code: From Pipeline View to One-Click Node Debugging](https://www.youtube.com/watch?v=q_zIPA6tzxM) |
 | 22 May 2026 | [Should AI Write Your Docs? A Team Discussion](https://www.youtube.com/watch?v=5NDeTIyjBoo) |
 | 08 May 2026 | [Spec-Driven Development for Data Practitioners](https://www.youtube.com/watch?v=rNYRe3nGPQA) |
