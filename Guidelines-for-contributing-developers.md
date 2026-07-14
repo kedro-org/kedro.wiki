@@ -17,9 +17,11 @@ This guide is a practical description of:
 
 ## Before you start: development set up
 
-To work on the Kedro codebase, you will need to be set up with Git, and Make.
+To work on the Kedro codebase, you will need to be set up with Git, Make, uv, and a virtual environment. Install uv by following the [official instructions](https://docs.astral.sh/uv/getting-started/installation/).
 
 You will also need to create and activate virtual environment. If this is unfamiliar to you, read through our [pre-requisites documentation](https://docs.kedro.org/en/stable/get_started/install.html#installation-prerequisites).
+
+Kedro requires Python 3.10 or higher. Make sure your virtual environment uses a supported version before running the install commands.
 
 Next, you'll need to fork the [Kedro source code from the GitHub repository](https://github.com/kedro-org/kedro):
 
@@ -30,7 +32,7 @@ If you need further guidance, consult the [GitHub documentation about forking a 
 
 You are almost ready to go. In your terminal, navigate to the folder into which you forked the Kedro code.
 
-Run these commands to install everything you need to work with Kedro:
+Activate your virtual environment and run these commands to install everything you need to work with Kedro:
 
 ```
 make install-test-requirements
@@ -84,7 +86,7 @@ We will work with you to complete your contribution, but we reserve the right to
 
 ## Create a pull request
 
-[Give your pull request a descriptive title](#pull-request-title-conventions). Before you submit it, consider the following:
+1. [Give your pull request a descriptive title](#pull-request-title-conventions). Before you submit it, consider the following:
 
 * You should aim for cross-platform compatibility on Windows, macOS and Linux
 * We use [Semantic Versioning](https://semver.org/) for versioning
@@ -98,13 +100,17 @@ We will work with you to complete your contribution, but we reserve the right to
            return sum(1 for elem in elements if element)
        ```
 
-Ensure that your PR builds cleanly before you submit it, by running the CI/CD checks locally, as follows:
-* `make lint`: PEP-8 Standards (`ruff`, `black`)
+2. Ensure that your PR builds cleanly before you submit it, by running the CI/CD checks locally, as follows:
+* `make lint`: PEP 8 compliance via `ruff` (including `ruff format` for formatting)
 * `make test`: unit tests, 100% coverage (`pytest`, `pytest-cov`)
 * `make e2e-tests`: end-to-end tests (`behave`)
 
 We place [conftest.py](https://docs.pytest.org/en/latest/reference/fixtures.html) files in some test directories to make fixtures reusable by any tests in that directory. If you need to see which test fixtures are available and where they come from, you can issue the following command `pytest --fixtures path/to/the/test/location.py`.
 |:-|
+
+3. Update `RELEASE.md` with a description of your change under the relevant section ("Major features and improvements", "Bug fixes and other changes", or "Documentation changes").
+
+4. If your change may affect Kedro-Viz, flag this to the Kedro-Viz team before merging.
 
 ### Pull request title conventions
 
