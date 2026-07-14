@@ -14,7 +14,10 @@ If you are a Windows user, you can still contribute to the documentation, but yo
 
 The following instructions are specifically for people working with documentation who may not already have a development setup. If you are comfortable with virtual environments, cloning and branching from a git repo and using `make` you don't need them and can probably jump to the section called [Build the documentation](#build-the-documentation).
 
-### Set up to build Kedro documentation
+
+### Prerequisites
+- Git, Make, and uv 
+- Python 3.10 or higher
 
 Follow the setup instructions in the [developer contributor guide](Guidelines-for-contributing-developers#before-you-start-development-set-up)
 to fork the Kedro repo, create and activate a Python virtual environment and install the dependencies necessary to build the documentation.
@@ -22,7 +25,21 @@ to fork the Kedro repo, create and activate a Python virtual environment and ins
 
 ### Build the documentation
 
-**MacOS users** can use `make` commands to build the documentation:
+Fork the repository, clone your fork locally, and install the documentation dependencies:
+
+```bash
+make install-docs-requirements
+```
+
+To preview the documentation locally with live reload as you edit:
+
+```bash
+make serve-docs
+```
+
+This starts a local server at `http://localhost:8000`. The docs are written in Markdown and built with MkDocs.
+
+To do a one-off build (output goes to `site/`):
 
 ```bash
 make build-docs
@@ -44,6 +61,20 @@ If you add extra pages of documentation, you should always include them within `
 To move or remove a page of documentation, first locate it in the repo, and also locate where it is specified in the `index.rst` or `.rst` for the relevant section within the table of contents.
 
 ### Create a pull request
+
+Before opening a pull request:
+
+1. Check for broken links:
+```bash
+make linkcheck
+```
+2. Run prose linting and fix any issues:
+```bash
+make language-lint
+```
+Vale checks your writing against the Kedro style rules in .github/styles/. Fix all reported issues before opening the PR.
+
+3. Update `RELEASE.md` with a one-line summary of your change under "Documentation changes".
 
 You need to submit any changes to the documentation via a branch.
 
