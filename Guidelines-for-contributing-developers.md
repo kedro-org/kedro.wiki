@@ -17,7 +17,7 @@ This guide is a practical description of:
 
 ## Before you start: development set up
 
-To work on the Kedro codebase, you will need to be set up with Git, Make, uv, and a virtual environment. Install uv by following the [official instructions](https://docs.astral.sh/uv/getting-started/installation/).
+To work on the Kedro codebase, you will need to be set up with Git, Make, uv, and a virtual environment. Install `uv` by following the [official instructions](https://docs.astral.sh/uv/getting-started/installation/).
 
 You will also need to create and activate virtual environment. If this is unfamiliar to you, read through our [pre-requisites documentation](https://docs.kedro.org/en/stable/get_started/install.html#installation-prerequisites).
 
@@ -50,13 +50,15 @@ Note: If you are working on `kedro-datasets`, you may need [additional system de
 
 ## Get started: areas of contribution
 
-Once you are ready to contribute, a good place to start is to take a look at the `good first issues` and `help wanted issues` on [GitHub](https://github.com/kedro-org/kedro/issues).
+Once you are ready to contribute, a good place to start is to take a look at [our curated open source ticket board](https://github.com/orgs/kedro-org/projects/16) or `good first issues` and `help wanted issues` on any of the official Kedro repositories on [GitHub](https://github.com/kedro-org/kedro/issues).
+
+> [!TIP] 
+> If you want to work on a new idea, reach out to the Kedro maintainer team via [Slack](https://slack.kedro.org/) or by opening a GitHub issue before opening a PR. That helps us align on the approach and gives your contribution the highest chance of being accepted.
 
 We focus on two areas for contribution: `core` and `plugin`:
 
 - `core` refers to the primary Kedro library. Read the [`core` contribution process](#core-contribution-process) for details.
 - [`plugin`](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) refers to new functionality that requires a Kedro CLI command e.g. adding in Airflow functionality and [adding a new dataset](https://docs.kedro.org/en/stable/extend_kedro/custom_datasets.html) to the `kedro-datasets` package. The [`plugin` development documentation](https://docs.kedro.org/en/stable/extend_kedro/plugins.html) contains guidance on how to design and develop a Kedro `plugin`.
-
 
 ### `core` contribution process
 
@@ -81,8 +83,9 @@ To contribute:
 6. Update the PR according to the reviewer's comments.
 7. Your PR will be merged by the Kedro team once all the comments are addressed.
 
-We will work with you to complete your contribution, but we reserve the right to take over abandoned PRs.
-|:-|
+>[!IMPORTANT]
+> We will work with you to complete your contribution, but we reserve the right to take over abandoned PRs.
+
 
 ## Create a pull request
 
@@ -90,7 +93,7 @@ We will work with you to complete your contribution, but we reserve the right to
 
 * You should aim for cross-platform compatibility on Windows, macOS and Linux
 * We use [Semantic Versioning](https://semver.org/) for versioning
-* We have designed our code to be compatible with Python 3.7 onwards and our style guidelines are (in cascading order):
+* We have designed our code to be compatible with Python 3.10 onwards and our style guidelines are (in cascading order):
      * [PEP 8 conventions](https://www.python.org/dev/peps/pep-0008/) for all Python code
      * [Google docstrings](https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) for code comments
      * [PEP 484 type hints](https://www.python.org/dev/peps/pep-0484/) for all user-facing functions/class methods; e.g.
