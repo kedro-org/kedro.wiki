@@ -50,7 +50,7 @@ Note: If you are working on `kedro-datasets`, you may need [additional system de
 
 ## Get started: areas of contribution
 
-Once you are ready to contribute, a good place to start is to take a look at [our curated open source ticket board](https://github.com/orgs/kedro-org/projects/16) or `good first issues` and `help wanted issues` on any of the official Kedro repositories on [GitHub](https://github.com/kedro-org/kedro/issues).
+Once you are ready to contribute, a good place to start is to take a look at [our curated open source ticket board](https://github.com/orgs/kedro-org/projects/16).
 
 > [!TIP] 
 > If you want to work on a new idea, reach out to the Kedro maintainer team via [Slack](https://slack.kedro.org/) or by opening a GitHub issue before opening a PR. That helps us align on the approach and gives your contribution the highest chance of being accepted.
@@ -62,7 +62,7 @@ We focus on two areas for contribution: `core` and `plugin`:
 
 ### `core` contribution process
 
-Typically, we only accept small contributions to the `core` Kedro library.
+Typically, we only accept small contributions to the `core` Kedro library, such as bug fixes and feature enhancements.
 
 To contribute:
 
