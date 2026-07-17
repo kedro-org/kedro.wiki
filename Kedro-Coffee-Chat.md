@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 17 Jul 2026 | [Reflection Hub](https://www.youtube.com/watch?v=s7vZWoJCfkU) |
 | 03 Jul 2026 | [All about the Data Catalog](https://www.youtube.com/watch?v=-rozSBY2g48) |
 | 19 Jun 2026 | [GraphRAG with Kedro](https://www.youtube.com/watch?v=--DfHOWTLR8) |
 | 05 Jun 2026 | [Kedro in VS Code: From Pipeline View to One-Click Node Debugging](https://www.youtube.com/watch?v=q_zIPA6tzxM) |
