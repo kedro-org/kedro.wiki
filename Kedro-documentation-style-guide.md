@@ -15,7 +15,7 @@ Where it's not obvious what the style should be, it's worth consulting the [Micr
 * Use Markdown formatting
 * Mark code blocks with the appropriate language to enable syntax highlighting
 * We use a `bash` lexer for all codeblocks that represent the terminal, and we don't include the prompt
-* We use the format `kedro <command> --<flag>=<value1>,<value2>` for command examples and suggestions
+* We use the format `kedro -- =, ` for command examples and suggestions
 
 ### Links
 * Make hyperlink descriptions as descriptive as you can. This is a good description:
@@ -41,19 +41,20 @@ Don't write this:
 * Don't use numbered bullets except for a sequence of activities or where you have to refer back to one of them in the text (or a diagram).
 
 ### Notes
-We use `.rst` directives to bring attention to key points. For example:
+We use [MkDocs admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) to bring attention to key points. For example:
 
-```{note}
-Do not pass "Go", do not collect £200.
+```markdown
+!!! note
+    Do not pass "Go", do not collect £200.
 ```
 
-* You will need to use restructured text formatting within the box. Aim to keep the formatting of the callout text plain, although you can include bold, italic, code and links.
+* Indent the admonition body by four spaces.
 * Keep the amount of text (and the number of callouts used) to a minimum.
 * Prefer to use `note`, `warning` and `important` only, rather than a larger range of callout.
 
-    * Use `note` for notable information
-    * Use `warning` to indicate a potential `gotcha`
-    * Use `important` when highlighting a key point that cannot be ignored
+ * Use `note` for notable information
+ * Use `warning` to indicate a potential `gotcha`
+ * Use `important` when highlighting a key point that cannot be ignored
 
 ### Kedro lexicon
 * Name of our product: Kedro and Kedro-Viz (note capitalisation).
@@ -68,10 +69,10 @@ Do not pass "Go", do not collect £200.
 * Avoid colloquialisms that may not translate to other regions/languages.
 * Avoid technical terminology, particularly acronyms, that do not pass the "Google test", which means it is not possible to find their meaning from a simple Google search.
 * Use imperatives to make instructions, or second person.
-  * For example "Complete the configuration steps" or "You should complete the configuration steps". Don't use the passive "The configuration steps should be completed" (see next bullet).
+ * For example "Complete the configuration steps" or "You should complete the configuration steps". Don't use the passive "The configuration steps should be completed" (see next bullet).
 * Avoid passive tense. What is passive tense? If you can add "by zombies" to the end of any sentence, it is passive.
-  * For example: "The configuration steps should be completed." can also be read as: "The configuration should be completed BY ZOMBIES".
-  * Instead, you'd write this: "You should complete the configuration steps" or better still, "Complete the configuration steps".
+ * For example: "The configuration steps should be completed." can also be read as: "The configuration should be completed BY ZOMBIES".
+ * Instead, you'd write this: "You should complete the configuration steps" or better still, "Complete the configuration steps".
 
 ### Tone of voice
 The Kedro brand has a particular tone of voice: Simple, Friendly and Functional.
@@ -89,7 +90,7 @@ Simple is not vague, verbose or full of jargon.
 #### Friendly 
 Friendly is approachable and open, and it makes discussions flow.
 
-> Kedro: Let’s make change happen. Together.
+> Kedro: Let's make change happen. Together.
 
 Friendly is not secretive, negative, vague or non-inclusive.
 
@@ -103,4 +104,4 @@ Functional is compelling, positive, inspiring.
 
 Functional is not try-hard, cliched or hyperbolic.
 
-> We’re ultra-sucessful business-builders.
+> We're ultra-sucessful business-builders.
