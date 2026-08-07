@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 07 Aug 2026 | [Dataset Validation is coming to Kedro](https://www.youtube.com/watch?v=tDJB4c5K6eg) |
 | 17 Jul 2026 | [Reflection Hub](https://www.youtube.com/watch?v=s7vZWoJCfkU) |
 | 03 Jul 2026 | [All about the Data Catalog](https://www.youtube.com/watch?v=-rozSBY2g48) |
 | 19 Jun 2026 | [GraphRAG with Kedro](https://www.youtube.com/watch?v=--DfHOWTLR8) |
