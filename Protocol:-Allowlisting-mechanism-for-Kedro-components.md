@@ -1,4 +1,3 @@
-# Protocol: Adding an Allowlisting Mechanism to a Kedro Component
 
 > Source: [kedro-org/kedro#5652](https://github.com/kedro-org/kedro/issues/5652) — "Design a unified allowlisting mechanism for Kedro components"
 
