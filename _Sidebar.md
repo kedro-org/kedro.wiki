@@ -20,6 +20,7 @@
 - [Kedro new project creation - how it works](https://github.com/kedro-org/kedro/wiki/Kedro-new-project-creation-%E2%80%90-how-it-works)
 - [The CI Setup: GitHub Actions](https://github.com/kedro-org/kedro/wiki/The-CI-Setup:-GitHub-Actions)
 - [The Performance Test Setup: Airspeed Velocity](https://github.com/kedro-org/kedro/wiki/The-Performance-Testing-Setup)
+- [Protocol: Allowlisting mechanism](https://github.com/kedro-org/kedro/wiki/Protocol:-Allowlisting-mechanism-for-Kedro-components)
 
 ## Kedro team norms
 - [Kedro team norms & ways of working ⭐️](Kedro-team-norms-&-ways-of-working-⭐%EF%B8%8F)
