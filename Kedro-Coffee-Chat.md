@@ -21,6 +21,7 @@ If you want to follow up after the stream, join [our Slack community](http://sla
 
 | Date        | Topic   |
 | ----------- | ------- |
+| 02 Oct 2026 | [Inspect, Don’t Run: Understanding a Kedro Project with ProjectSnapshot](https://www.youtube.com/watch?v=jr36PNl-T9U) |
 | 04 Sept 2026 | [Kedro Skills: Supercharging Your AI Coding Assistant](https://www.youtube.com/watch?v=limCDdiF3Kk) |
 | 07 Aug 2026 | [Dataset Validation is coming to Kedro](https://www.youtube.com/watch?v=tDJB4c5K6eg) |
 | 17 Jul 2026 | [Reflection Hub](https://www.youtube.com/watch?v=s7vZWoJCfkU) |
